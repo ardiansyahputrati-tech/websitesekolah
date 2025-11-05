@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMK Contoh — Profil Sekolah</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#home">SMK</a>
+      <button id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigasi">☰</button>
+      <nav id="main-nav" class="nav" hidden>
+        <a href="#home" class="nav-link">Beranda</a>
+        <a href="#profil" class="nav-link">Profil</a>
+        <a href="#guru" class="nav-link">Guru &amp; Staf</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Selamat datang di SMK</h1>
+        <p>Menyediakan pendidikan vokasi unggul, berkarakter, dan siap kerja.</p>
+        <p><a class="button" href="#profil">Pelajari Lebih Lanjut</a></p>
+      </div>
+    </section>
+
+    <section id="profil" class="container section">
+      <h2>Profil Sekolah</h2>
+      <p>SMK  berdiri sejak 2005, berfokus pada kejuruan teknologi informasi dan industri kreatif. Visi kami adalah menjadi lembaga pendidikan vokasi yang terdepan dalam pengembangan kompetensi dan karakter.</p>
+      <div class="grid-2">
+        <div>
+          <h3>Visi</h3>
+          <p>Menjadi pusat pendidikan vokasi yang menghasilkan lulusan profesional, berintegritas, dan adaptif terhadap perkembangan teknologi.</p>
+        </div>
+        <div>
+          <h3>Misi</h3>
+          <ul>
+            <li>Menyelenggarakan pendidikan berkualitas yang relevan dengan kebutuhan industri.</li>
+            <li>Mengembangkan keterampilan teknis dan soft skills siswa.</li>
+            <li>Membangun kemitraan dengan dunia usaha dan industri.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="guru" class="container section">
+      <h2>Guru &amp; Staf</h2>
+      <p>Berikut daftar guru inti dan staf administrasi.</p>
+      <div class="table-wrap">
+        <table class="teacher-table" aria-describedby="teacher-desc">
+          <caption id="teacher-desc">Daftar guru dan staf SMK Contoh</caption>
+          <thead>
+            <tr>
+              <th scope="col">No</th>
+              <th scope="col">Nama</th>
+              <th scope="col">Mapel / Jabatan</th>
+              <th scope="col">Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>rudi</td><td>Kepala Sekolah</td><td><a href="mailto:rudi@smk.sch.id">rudi@smk.sch.id</a></td></tr>
+            <tr><td>2</td><td>budi, S.Pd</td><td>Guru Bahasa Indonesia</td><td><a href="mailto:budi@smk.sch.id">budi@smk.sch.id</a></td></tr>
+            <tr><td>3</td><td>budi, M.Kom</td><td>Guru TKJ</td><td><a href="mailto:budi@smk.sch.id">budi@smk.sch.id</a></td></tr>
+            <tr><td>4</td><td>gilo</td><td>Staf Administrasi</td><td><a href="mailto:gilo@smk.sch.id">gilo@smk.sch.id</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="galeri" class="container section">
+      <h2>Galeri Kegiatan</h2>
+      <p>Dokumentasi kegiatan siswa dan lomba.</p>
+      <div class="gallery" role="list">
+        <img src="https://picsum.photos/seed/1/600/400" alt="Kegiatan siswa 1" title="Kegiatan siswa 1" data-full="https://picsum.photos/seed/1/1200/800" role="listitem">
+        <img src="https://picsum.photos/seed/2/600/400" alt="Kegiatan siswa 2" title="Kegiatan siswa 2" data-full="https://picsum.photos/seed/2/1200/800" role="listitem">
+        <img src="https://picsum.photos/seed/3/600/400" alt="Kegiatan siswa 3" title="Kegiatan siswa 3" data-full="https://picsum.photos/seed/3/1200/800" role="listitem">
+        <img src="https://picsum.photos/seed/4/600/400" alt="Kegiatan siswa 4" title="Kegiatan siswa 4" data-full="https://picsum.photos/seed/4/1200/800" role="listitem">
+      </div>
+
+      <!-- Modal Lightbox -->
+      <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau gambar">
+        <button id="lb-close" class="lb-close" aria-label="Tutup">×</button>
+        <button id="lb-prev" class="lb-nav" aria-label="Sebelumnya">‹</button>
+        <img id="lb-img" src="" alt="Pratinjau gambar">
+        <button id="lb-next" class="lb-nav" aria-label="Berikutnya">›</button>
+      </div>
+    </section>
+
+    <section id="kontak" class="container section">
+      <h2>Kontak</h2>
+      <p>Hubungi kami melalui formulir berikut atau telepon ke <strong>(021) 555-1234</strong>.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="form-grid">
+          <label for="name">Nama lengkap</label>
+          <input type="text" name="name" id="name" required minlength="3">
+
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" required>
+
+          <label for="subject">Subjek</label>
+          <input type="text" name="subject" id="subject">
+
+          <label for="message">Pesan</label>
+          <textarea name="message" id="message" rows="5" required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="button">Kirim Pesan</button>
+          <button type="reset" class="button button-secondary">Reset</button>
+        </div>
+
+        <p id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> SMK Contoh — Semua hak dilindungi.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
